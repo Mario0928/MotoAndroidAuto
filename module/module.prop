@@ -1,0 +1,6 @@
+id=moto_android_auto
+name=Moto Android Auto Enabler
+version=v1.0.0
+versionCode=100
+author=Mario
+description=Systemlessly mounts Google-signed AndroidAutoStub into /product/priv-app with Android 16 privapp-permissions, sysconfig allowlist, and SYSTEM_AUTOMOTIVE_PROJECTION role binding.
